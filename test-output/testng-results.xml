@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-23T15:07:49 IST" name="Suite" finished-at="2026-11-23T15:08:49 IST" duration-ms="59768">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistrationTest.verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3a4621bd]" name="verify_account_regitrstion" class="testCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@1f010bf0]" name="verify_login" class="testCases.TC002_LoginTest"/>
+        <method signature="TC001_AccountRegistrationTest.verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4eb386df]" name="verify_account_regitrstion" class="testCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@79517588]" name="verify_login" class="testCases.TC002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@1f010bf0]" name="verify_login" class="testCases.TC002_LoginTest"/>
+        <method signature="TC002_LoginTest.verify_login()[pri:0, instance:testCases.TC002_LoginTest@79517588]" name="verify_login" class="testCases.TC002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistrationTest.verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3a4621bd]" name="verify_account_regitrstion" class="testCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC001_AccountRegistrationTest.verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4eb386df]" name="verify_account_regitrstion" class="testCases.TC001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-11-23T15:07:49 IST" name="Linux-chrome" finished-at="2026-11-23T15:08:14 IST" duration-ms="24987">
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginTest@1f010bf0]" started-at="2026-11-23T15:08:08 IST" name="setUp" finished-at="2026-11-23T15:08:11 IST" duration-ms="3034" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC002_LoginTest@1f010bf0]" started-at="2026-11-23T15:08:11 IST" name="verify_login" finished-at="2026-11-23T15:08:14 IST" duration-ms="3330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="testDown()[pri:0, instance:testCases.TC002_LoginTest@1f010bf0]" started-at="2026-11-23T15:08:14 IST" name="testDown" finished-at="2026-11-23T15:08:14 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDown -->
+      </class> <!-- testCases.TC002_LoginTest -->
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@3a4621bd]" started-at="2026-11-23T15:07:50 IST" name="setUp" finished-at="2026-11-23T15:08:01 IST" duration-ms="10900" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3a4621bd]" started-at="2026-11-23T15:08:01 IST" name="verify_account_regitrstion" finished-at="2026-11-23T15:08:08 IST" duration-ms="6400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_regitrstion -->
+        <test-method is-config="true" signature="testDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@3a4621bd]" started-at="2026-11-23T15:08:08 IST" name="testDown" finished-at="2026-11-23T15:08:08 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- Linux-chrome -->
+    <test started-at="2026-11-23T15:08:15 IST" name="Linux-firefox" finished-at="2026-11-23T15:08:49 IST" duration-ms="33771">
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginTest@79517588]" started-at="2026-11-23T15:08:36 IST" name="setUp" finished-at="2026-11-23T15:08:44 IST" duration-ms="7353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC002_LoginTest@79517588]" started-at="2026-11-23T15:08:44 IST" name="verify_login" finished-at="2026-11-23T15:08:48 IST" duration-ms="4202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="testDown()[pri:0, instance:testCases.TC002_LoginTest@79517588]" started-at="2026-11-23T15:08:48 IST" name="testDown" finished-at="2026-11-23T15:08:49 IST" duration-ms="1175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDown -->
+      </class> <!-- testCases.TC002_LoginTest -->
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@4eb386df]" started-at="2026-11-23T15:08:15 IST" name="setUp" finished-at="2026-11-23T15:08:28 IST" duration-ms="12565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Linux]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_account_regitrstion()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4eb386df]" started-at="2026-11-23T15:08:28 IST" name="verify_account_regitrstion" finished-at="2026-11-23T15:08:35 IST" duration-ms="7021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_regitrstion -->
+        <test-method is-config="true" signature="testDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@4eb386df]" started-at="2026-11-23T15:08:35 IST" name="testDown" finished-at="2026-11-23T15:08:36 IST" duration-ms="1426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- Linux-firefox -->
+  </suite> <!-- Suite -->
+</testng-results>
